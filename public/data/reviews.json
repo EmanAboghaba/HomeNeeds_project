@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "name": "Alex P.",
+    "title": "Marketing Manager",
+    "email": "alex.p@example.com",
+    "avatar": "/avatars/1.jpg",
+    "body": "I've been using this product for months, and it has completely changed my workflow. The interface is intuitive, and the customer support is top-notch."
+  },
+  {
+    "id": 2,
+    "name": "Sarah J.",
+    "title": "Freelance Designer",
+    "email": "sarah.j@example.com",
+    "avatar": "/avatars/1.jpg",
+    "body": "The quality of the service is beyond reliable and has saved me countless hours. The design is sleek and modern, which is a huge ."
+  },
+  {
+    "id": 3,
+    "name": "David L.",
+    "title": "Software Engineer",
+    "email": "david.l@example.com",
+    "avatar": "/avatars/1.jpg",
+    "body": "An absolute game-changer! The performance is outstanding, and the new features are exactly what I needed. This is now an essential part of my toolkit."
+  },
+  {
+    "id": 4,
+    "name": "Maria K.",
+    "title": "Startup Founder",
+    "email": "maria.k@example.com",
+    "avatar": "/avatars/1.jpg",
+    "body": "Their attention to detail is impressive. We've seen a significant increase in user engagement since implementing their solution. It's a fantastic ."
+  },
+  {
+    "id": 5,
+    "name": "Ben T.",
+    "title": "Product Manager",
+    "email": "ben.t@example.com",
+    "avatar": "/avatars/1.jpg",
+    "body": "The seamless integration was a breeze. It's a reliable and robust platform that has exceeded all our expectations. The team is very responsive to feedback."
+  },
+  {
+    "id": 6,
+    "name": "ahmed",
+    "title": "Product Manager",
+    "email": "ben.t@example.com",
+    "avatar": "/avatars/1.jpg",
+    "body": "The seamless integration was a breeze. It's a reliable and robust platform that has exceeded all our expectations. The team is very responsive to feedback."
+  }
+]

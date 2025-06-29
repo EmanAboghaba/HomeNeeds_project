@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "title": "Soft Cotton Towels",
+    "description": "High-quality cotton towels with good material ",
+    "image": "/images/4.webp",
+    "price": 25.99,
+    "rating": 4.5,
+    "reviews": 120
+  },
+  {
+    "id": 2,
+    "title": "Wooden Storage Rack",
+    "description": "Modern, space-saving storage rack.",
+    "image": "/images/4.webp",
+    "price": 49.99,
+    "rating": 4.7,
+    "reviews": 85
+  },
+  {
+    "id": 3,
+    "title": "Ceramic Dish Set",
+    "description": "Elegant 16-piece dinnerware for 4 people.",
+    "image": "/images/4.webp",
+    "price": 75.0,
+    "rating": 4.8,
+    "reviews": 60
+  },
+  {
+    "id": 3,
+    "title": "Ceramic Dish Set",
+    "description": "Elegant 16-piece dinnerware for 4 people.",
+    "image": "/images/4.webp",
+    "price": 75.0,
+    "rating": 4.8,
+    "reviews": 60
+  },
+  {
+    "id": 3,
+    "title": "Ceramic Dish Set",
+    "description": "Elegant 16-piece dinnerware for 4 people.",
+    "image": "/images/4.webp",
+    "price": 75.0,
+    "rating": 4.8,
+    "reviews": 60
+  }
+]
